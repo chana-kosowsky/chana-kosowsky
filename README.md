@@ -4,6 +4,8 @@ I'm a graduate of the Practical Software Engineer (MAHAT) program and the KamaTe
 
 ## Featured: MedExtract
 
+<a href="https://github.com/chana-kosowsky/MedExtract"><img src="assets/medextract.svg" width="100%" alt="A handwritten form becomes a structured record, and an unclear date is flagged for review"></a>
+
 **Reads scanned and handwritten lab forms and turns them into structured records.** Built for the 2026 open-source AI hackathon, for a challenge set by Israel's Central Virology Laboratory and Ministry of Health.
 
 - A vision model reads the form. Code then verifies it: ID check digits, dates, and barcodes on the page.
