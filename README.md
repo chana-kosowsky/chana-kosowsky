@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Chana Kosowsky, Full-Stack and AI Developer. I build complete apps with AI inside, and the code that checks its answers.">
+<img src="assets/banner-2.svg" width="100%" alt="Chana Kosowsky, Full-Stack and AI Developer. I build apps from database to screen, and the code that keeps AI honest.">
 
 I'm a graduate of the Practical Software Engineer (MAHAT) program and the KamaTech algorithms program. In my practicum I built LLM-powered tools: a chat assistant inside a desktop business application, automated invoice retrieval from email, and the foundations of a RAG-based semantic search.
 
@@ -15,6 +15,20 @@ I'm a graduate of the Practical Software Engineer (MAHAT) program and the KamaTe
 `Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Claude` `Gemini`
 
 **[Live demo](https://medextract-pszj.onrender.com)** (may take a minute to wake up) · **[Code](https://github.com/chana-kosowsky/MedExtract)**
+
+## Featured: Studio App and Phone Line
+
+<a href="https://github.com/chana-kosowsky/studio-app-and-phone-line"><img src="assets/studio.svg" width="100%" alt="A desktop app without internet sends its list to a phone line, where a student cancels a class and books another"></a>
+
+**Runs a small Pilates studio whose computer has no internet, for students whose phones have no internet either.** The teacher works in a desktop app, and the students cancel and book classes by calling an automatic line.
+
+- The last free place is never given twice, even when two students call at the same moment.
+- The data is saved in two places, and a damaged file is restored by itself.
+- Over 300 automated tests, many of them play whole phone calls.
+
+`JavaScript` `Electron` `Cloudflare Workers` `SQLite`
+
+**[Code and a sample call](https://github.com/chana-kosowsky/studio-app-and-phone-line)**
 
 ## More projects
 
@@ -56,9 +70,10 @@ Also: [Bus Transport API](https://github.com/chana-kosowsky/bus-transport-api) (
 <table>
 <tr><td><b>AI</b></td><td>LLM integration, tool calling, structured output, RAG, vector embeddings</td></tr>
 <tr><td><b>Languages</b></td><td>C#, Java, Python, JavaScript, TypeScript, SQL</td></tr>
-<tr><td><b>Back end</b></td><td>ASP.NET Core, Node.js, Express, FastAPI, Flask, Spring Boot</td></tr>
+<tr><td><b>Back end</b></td><td>ASP.NET Core, Node.js, Express, FastAPI, Flask, Spring Boot, Cloudflare Workers</td></tr>
 <tr><td><b>Front end</b></td><td>React, Angular, HTML, CSS, Tailwind, Bootstrap</td></tr>
-<tr><td><b>Databases</b></td><td>PostgreSQL, SQL Server, MySQL, MongoDB, Redis</td></tr>
+<tr><td><b>Desktop</b></td><td>Electron</td></tr>
+<tr><td><b>Databases</b></td><td>PostgreSQL, SQL Server, MySQL, SQLite, MongoDB, Redis</td></tr>
 <tr><td><b>Tools</b></td><td>Git, Docker, Swagger</td></tr>
 </table>
 
