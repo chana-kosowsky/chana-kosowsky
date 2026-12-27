@@ -1,4 +1,4 @@
-<img src="assets/banner-2.svg" width="100%" alt="Chana Kosowsky, Full-Stack and AI Developer. I build apps from database to screen, and the code that keeps AI honest.">
+<img src="assets/banner-3.svg" width="100%" alt="Chana Kosowsky, Full-Stack and AI Developer. I build web and desktop apps, from database to screen, with LLMs built in.">
 
 I'm a graduate of the Practical Software Engineer (MAHAT) program and the KamaTech algorithms program. In my practicum I built LLM-powered tools: a chat assistant inside a desktop business application, automated invoice retrieval from email, and the foundations of a RAG-based semantic search.
 
